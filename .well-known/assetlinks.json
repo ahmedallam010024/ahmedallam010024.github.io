@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ahmedallam010024.atlas",
+        "sha256_cert_fingerprints": ["14:29:FE:19:C2:AB:01:08:6F:C0:30:D8:C5:69:64:FF:8C:E7:DD:69:16:D6:82:B4:19:D5:2A:C1:95:8E:90:2B"]
+      }
+    }]
